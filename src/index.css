@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #FFFFFF;
+  --color-paper: #F7F5F2;
+  --color-ink: #111111;
+  --color-crimson: #D31027;
+  --color-crimson-deep: #A80D1F;
+  --font-iron: "Anton", sans-serif;
+  --font-flow: "Cormorant Garamond", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  --bg: #FFFFFF;
+  --paper: #F7F5F2;
+  --ink: #111111;
+  --accent: #D31027;
+  --accent-deep: #A80D1F;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--ink);
+  overflow-x: clip;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(211, 16, 39, 0.55) transparent;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  overflow-x: clip;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+/* Ultra-minimal architectural crimson scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(211, 16, 39, 0.45);
+}
+
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active {
+  background: #D31027;
+}
+
+.editorial-hairline-grid {
+  background-image: linear-gradient(to right, rgba(211, 16, 39, 0.06) 1px, transparent 1px);
+  background-size: 25% 100%;
+}
+
+:focus-visible {
+  outline: 2px solid #D31027;
+  outline-offset: 2px;
+}
